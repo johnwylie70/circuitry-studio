@@ -20,8 +20,9 @@ Circuitry is highly visual: nothing is a black box. Every editor opens beside it
 
 | | | |
 |---|---|---|
-| ![The code editor, with Python fractals running beside it](images/code-python-fractals.jpg) **Code, with its picture beside it.** A real editor with breakpoints, in Python or JavaScript. | ![A workflow of connected nodes running in the editor](images/react-editor.jpg) **Workflows.** Agents, APIs and code as nodes on a canvas that runs. | ![The design studio laying out a web page](images/web-design.jpg) **Design.** Pages and app screens, HTML and layout, with the pen at hand. |
-| ![The whiteboard, with sketches and arrows](images/whiteboard-sketch.jpg) **Whiteboards.** Sketch, plan, think — and keep it in the project. | ![A CodeBook notebook with plots and figures inline](images/codebook-surface-plot.jpg) **Notebooks.** Cells of markdown, code, tables and charts, run top to bottom. | ![A 3D scene running in three.js](images/threejs-3d-scene.jpg) **3D.** Three.js scenes that run live beside their code. |
+| ![The code editor, with Python fractals running beside it](images/code-python-fractals.jpg) **Code, with its picture beside it.** A real editor with breakpoints, in Python or JavaScript. | ![The React editor: TSX and JSX on the left, the page updating beside them as you type](images/react-editor.jpg) **React, live.** TSX and JSX on the left, the page updating beside them as you type. | ![A workflow canvas: agents, code, vision, databases, MCP, HTTP and control-flow nodes around a Rust code node](images/workflow-canvas.jpg) **Workflows.** Agents, APIs and code as nodes on a canvas that runs. |
+| ![The design studio laying out a web page](images/web-design.jpg) **Design.** Pages and app screens, HTML and layout, with the pen at hand. | ![The whiteboard, with sketches and arrows](images/whiteboard-sketch.jpg) **Whiteboards.** Sketch, plan, think — and keep it in the project. | ![A CodeBook notebook with plots and figures inline](images/codebook-surface-plot.jpg) **Notebooks.** Cells of markdown, code, tables and charts, run top to bottom. |
+| ![A 3D scene running in three.js](images/threejs-3d-scene.jpg) **3D.** Three.js scenes that run live beside their code. | | |
 
 ## See it
 
