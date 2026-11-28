@@ -71,25 +71,37 @@ Workflow code nodes, CodeBook cells and demos all take the same ten languages, a
 
 Drive them all from one another with [Circuit](https://circuitry.dev/docs/circuit): a small app on your Mac, PC or Linux box that your other devices reach over Wi-Fi — or from anywhere with [Home Circuit](https://circuitry.dev/docs/circuit).
 
-## Made in Circuitry
+## Your coding agent, with eyes
 
-The libraries and demos below were all built in Circuitry Studio, and each one is a working showpiece of what the studio is for:
+Claude Code, Codex and Gemini run right here, in real terminals on your own machine. Circle something, select it, then say what you want — what you select is what your agent sees, the document's real structure, not a screenshot. Code edits come back as an accept-or-reject diff.
 
-| | JavaScript | Python |
-|---|---|---|
-| Draws: 2D and 3D graphics | [pictures.js](https://github.com/johnwylie70/pictures.js) | [Pyctures](https://github.com/johnwylie70/pyctures) |
-| Plays: synths, samples, songs | [synths.js](https://github.com/johnwylie70/synths.js) | [synths](https://github.com/johnwylie70/synths-py) |
-| Effects on the graphics card | [visualfx.js](https://github.com/johnwylie70/visualfx.js) | [pyvisualfx](https://github.com/johnwylie70/pyvisualfx) |
-| Controls: dials, keyboards, scopes | [dials.js](https://github.com/johnwylie70/dials.js) | [pydials](https://github.com/johnwylie70/pydials) |
-| Sheet music | [notation.js](https://github.com/johnwylie70/notation.js) | [pynotation](https://github.com/johnwylie70/pynotation) |
+**[Coding agents in Circuitry →](https://circuitry.dev/coding-agents)**
 
-And the [Megademo](https://github.com/johnwylie70/megademo) puts all three sound libraries through twelve parts of demo-scene effects, in the style of the C64 and Amiga — the whole IDE demonstrated in three minutes of fun.
+## Diagrams you design with
+
+Class, sequence, entity-relationship, state, flowchart and workflow diagrams — drawn by the agent from a request, or from your code and logs, and still editable: every fill, corner and line end is yours to change. Sketch-to-diagram turns a whiteboard drawing into the real thing.
+
+**[Diagrams in the docs →](https://circuitry.dev/docs/class-diagrams)**
+
+## Fun to learn
+
+Python and JavaScript you can see, hear and play. It is a highly visual IDE with instant feedback: beginners get results in a few lines, and that inspires them to learn more.
+
+**[Start learning →](https://circuitry.dev/docs/learn)**
+
+## Circuit: your computer, from anywhere
+
+A small app in the menu bar or system tray of your Mac, PC or Linux box. Sketch art on your iPad with Apple Pencil, drive terminal agents from your phone, and run open-weight models on your own machine — no cloud, no API bill. Your other devices reach it over Wi-Fi, or from anywhere with Home Circuit.
+
+**[Circuit in the docs →](https://circuitry.dev/docs/circuit)** &nbsp;·&nbsp; **[Local models →](https://circuitry.dev/docs/local-models)**
+
+## Remember when computers were fun?
+
+A megademo, made in Circuitry: in the 1980s and 90s people made demos like this on home computers, to be creative with code, graphics and sound. This one is written in Python and JavaScript and plays in the studio — edit the code and the preview changes as you go.
 
 [![The Megademo: the title screen over a neon grid](videos/megademo-poster.jpg)](https://youtu.be/6fKMwrOik5k)
 
-*[▶ Watch the Megademo on YouTube →](https://youtu.be/6fKMwrOik5k)*
-
-Maths animations live at [pymations](https://github.com/johnwylie70/pymations), and [openclaw-circuit](https://github.com/johnwylie70/openclaw-circuit) connects Circuitry to the models your Circuit shares.
+*[▶ Watch the Megademo on YouTube →](https://youtu.be/6fKMwrOik5k)* · *[its repository →](https://github.com/johnwylie70/megademo)*
 
 ## Get it
 
