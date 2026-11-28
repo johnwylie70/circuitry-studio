@@ -44,6 +44,22 @@ Everything below runs in Circuitry, in JavaScript or in Python, and every file o
 - **A full IDE underneath.** Breakpoint debugging, Git, and a real editor for every file — in the desktop app or the browser.
 - **Everything in one project.** Code, workflows, designs, whiteboards, notebooks and sheets share one canvas, and co-edit live with someone else on any device.
 
+## Everything in the studio
+
+| | |
+|---|---|
+| **Agentic IDE** | Agent chat and inline AI in every editor; Claude Code, Codex and Gemini in real terminals; vim mode everywhere; breakpoint debugging for Python, JavaScript and TypeScript; interactive terminals |
+| **Sketch & diagrams** | Handwriting becomes text; sketches pin arrows and become diagrams; a sketched system becomes a runnable workflow; flowcharts, sequence and class diagrams the agent draws from how the code actually works |
+| **The agent tests its work** | It opens what it built, clicks, types and taps through it, reads the console and network, and checks phone and tablet layouts at real widths — while you watch |
+| **Design** | A full vector and UI design studio: artboards, layers, alignment guides, 1,900+ fonts, shape recognition; drawings convert to HTML, SVG and code; multi-page website builder |
+| **Images & vision** | Image generation; on-device background removal; OCR for text, handwriting and maths → LaTeX; describe, caption and alt-text; screenshot → code; mockup → HTML or React; 200,000+ icons and clipart |
+| **Data** | SQLite, Postgres, MySQL, SQL Server, Oracle, Snowflake, BigQuery and Supabase nodes with a visual editor and SQL wizard; Excel-compatible spreadsheets; bar, line, scatter, pie and 3D charts; an AI Data Wizard; vector store and RAG knowledge base |
+| **Workflows** | Agent, code, image, chart, database and 3D-scene nodes; conditions, loops, fork and join; an Integration Wizard for instant APIs; webhooks, triggers and cron scheduling; deploy to the cloud — or export the whole pipeline as production code in thirteen languages |
+| **Notebooks** | Any workflow opens as a CodeBook; every cell picks its language; compiled cells run offline at near-native speed, a phone included |
+| **Models & privacy** | Cloud frontier models, your own key, free local models (Ollama, LM Studio, MLX), or Apple Intelligence fully on-device; encrypted credentials and private environment variables |
+| **Devices & compute** | Pair iPad, iPhone and Android with your computer over Wi-Fi; Home Circuit reaches it from anywhere; cloud Linux dev machines; clusters with parallel execution and GPU acceleration |
+| **Collaboration** | Share any document with a link; live co-editing with cursors and pen; pair programming across tabs and documents; request and grant edit control |
+
 ## Languages
 
 Circuitry runs ten languages, chosen per step — one piece of work can wrangle data in Python, hand the heavy pass to Rust, and format the answer in JavaScript:
