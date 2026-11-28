@@ -6,11 +6,11 @@
 
 [![Circuitry on a laptop, an iPad and an iPhone: the Synthesizer demo's Python code and its dials on the laptop and phone, a visual-effects scene on the iPad](images/laptop-ipad-iphone.png)](https://www.circuitry.dev)
 
-**[Open Circuitry in your browser →](https://circuitry.dev)** &nbsp;·&nbsp; **[Pricing →](https://circuitry.dev/pricing)**
+**[Open Circuitry in your browser →](https://circuitry.dev)**
 
 Every tool you need to create or vibe code: apps, websites, diagrams, presentations, 3D, music and animated explainer videos. For work or your next startup, for fun, or for learning — start the moment an idea arrives, on whatever is in your hand: desktop, tablet or phone.
 
-**Free for non-commercial use, no card.** Home Circuit, cloud machines and cloud workflows need a paid plan.
+**Free for non-commercial use, no card.**
 
 Circuitry Studio is one canvas where code, workflows, design, diagrams, notebooks, sheets and agents live together. Chat is AI's first interface, not its last: here the AI works where you work — an agent edits your code in its editor, a workflow draws itself as nodes on a canvas, a design renders beside the code that made it. Nothing is hidden in a scroll of text.
 
@@ -63,7 +63,7 @@ And the [Megademo](https://github.com/johnwylie70/megademo) puts all three sound
 
 ## Get it
 
-Open [circuitry.dev](https://circuitry.dev) in a browser and start — nothing to install. The desktop app for macOS, Windows and Linux is a download away. Free for non-commercial use; paid plans start at $9 a month: [pricing →](https://circuitry.dev/pricing)
+Open [circuitry.dev](https://circuitry.dev) in a browser and start — nothing to install. The desktop app for macOS, Windows and Linux is a download away. Free for non-commercial use.
 
 ---
 
