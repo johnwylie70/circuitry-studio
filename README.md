@@ -1,12 +1,18 @@
+<p align="center"><img src="images/logo-512.png" width="110" alt="The Circuitry logo"></p>
+
 # Circuitry Studio
 
-[![Circuitry Studio: the code editor, the workflow canvas and the picture they draw, on one screen](images/laptop-ipad-iphone.png)](https://www.circuitry.dev)
+### The visual IDE *that lets you see and control what AI builds.*
+
+[![Circuitry on a laptop, an iPad and an iPhone: the Synthesizer demo's Python code and its dials on the laptop and phone, a visual-effects scene on the iPad](images/laptop-ipad-iphone.png)](https://www.circuitry.dev)
 
 **[Open Circuitry in your browser →](https://circuitry.dev)** &nbsp;·&nbsp; **[Pricing →](https://circuitry.dev/pricing)**
 
-Circuitry Studio is a visual IDE with AI built through it: one canvas where code, workflows, design, diagrams, notebooks, sheets and agents live together, and you can see and control everything the AI builds. It runs on macOS, Windows, Linux and in your web browser, and it is coming to the iPad, where a sketch in Apple Pencil becomes working code and an architecture diagram.
+Every tool you need to create or vibe code: apps, websites, diagrams, presentations, 3D, music and animated explainer videos. For work or your next startup, for fun, or for learning — start the moment an idea arrives, on whatever is in your hand: desktop, tablet or phone.
 
-Chat is AI's first interface, not its last. In Circuitry the AI works where you work: an agent edits your code in its editor, a workflow draws itself as nodes on a canvas, a design renders beside the code that made it. Nothing is hidden in a scroll of text.
+**Free for non-commercial use, no card.** Home Circuit, cloud machines and cloud workflows need a paid plan.
+
+Circuitry Studio is one canvas where code, workflows, design, diagrams, notebooks, sheets and agents live together. Chat is AI's first interface, not its last: here the AI works where you work — an agent edits your code in its editor, a workflow draws itself as nodes on a canvas, a design renders beside the code that made it. Nothing is hidden in a scroll of text.
 
 ## See it
 
@@ -33,7 +39,7 @@ Nothing here is a video of someone else's screen trick. Everything below runs in
 | ![The code editor, with Python fractals running beside it](images/code-python-fractals.jpg) **Code, with its picture beside it.** A real editor with breakpoints, in Python or JavaScript. | ![A workflow of connected nodes running in the editor](images/react-editor.jpg) **Workflows.** Agents, APIs and code as nodes on a canvas that runs. | ![The design studio laying out a web page](images/web-design.jpg) **Design.** Pages and app screens, HTML and layout, with the pen at hand. |
 | ![The whiteboard, with sketches and arrows](images/whiteboard-sketch.jpg) **Whiteboards.** Sketch, plan, think — and keep it in the project. | ![A CodeBook notebook with plots and figures inline](images/codebook-surface-plot.jpg) **Notebooks.** Cells of markdown, code, tables and charts, run top to bottom. | ![A 3D scene running in three.js](images/threejs-3d-scene.jpg) **3D.** Three.js scenes that run live beside their code. |
 
-## What it does
+## Major features
 
 - **See and control what AI builds.** Frontier cloud models, local models, or CLI agents such as Claude Code, Codex and Gemini as nodes on your canvas — working where you can watch, steer and stop them.
 - **Workflows that are real programs.** Draw a pipeline, run it in the editor, then deploy it as a webhook API with rollback. Or press Generate Code and take the same pipeline out as code in your own language, to host yourself. No lock-in.
@@ -57,8 +63,8 @@ And the [Megademo](https://github.com/johnwylie70/megademo) puts all three sound
 
 ## Get it
 
-Open [circuitry.dev](https://circuitry.dev) in a browser and start — nothing to install. The desktop app for macOS, Windows and Linux is a download away, and the free plan is a real workspace, not a trial. Paid plans start at $9 a month: [pricing →](https://circuitry.dev/pricing)
+Open [circuitry.dev](https://circuitry.dev) in a browser and start — nothing to install. The desktop app for macOS, Windows and Linux is a download away. Free for non-commercial use; paid plans start at $9 a month: [pricing →](https://circuitry.dev/pricing)
 
 ---
 
-MIT licence. The screenshots and videos on this page are of Circuitry Studio; the libraries above are MIT and live in their own repositories.
+The screenshots and videos on this page are of Circuitry Studio; the libraries above are MIT and live in their own repositories.
