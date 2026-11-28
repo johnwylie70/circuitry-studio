@@ -14,7 +14,11 @@ Every tool you need to create or vibe code: apps, websites, diagrams, presentati
 
 Circuitry Studio is one canvas where code, workflows, design, diagrams, notebooks, sheets and agents live together. Chat is AI's first interface, not its last: here the AI works where you work — an agent edits your code in its editor, a workflow draws itself as nodes on a canvas, a design renders beside the code that made it. Nothing is hidden in a scroll of text.
 
-Circuitry is highly visual: nothing is a black box. Every editor opens beside its live preview — React and web pages update as you type, Python draws next to its code, and a generated back-end in Django, FastAPI, Express and more wires straight up to a live front-end.
+## Live, as you type
+
+Circuitry is highly visual: nothing is a black box. Every editor opens beside its live preview — React and web pages update as you type, Python draws next to its code, Markdown renders beside itself, and a generated back-end in Django, FastAPI, Express and more wires straight up to a live front-end. The same preview pane runs your workflow's web nodes, and the agent can open, click through and screenshot what it builds.
+
+[![The React editor: Homepage.tsx on the left, the page it draws updating beside it as you type](images/react-editor.jpg)](https://www.circuitry.dev)
 
 ## The surfaces
 
