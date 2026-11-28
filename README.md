@@ -52,7 +52,7 @@ Everything below runs in Circuitry, in JavaScript or in Python, and every file o
 
 ## The Demos folder
 
-A folder of demos ships with Circuitry, and each one is the real thing: open it and it appears in the editor — running in its preview, its code beside it, the agent chat box next to them both. Change anything you like; the demo you open is your own copy. Or ask the agent to build one of your own, and watch it appear the same way.
+A folder of demos ships with Circuitry, and each one is the real thing: open it and it appears in the editor — running in its preview, its code beside it, the agent chat box next to them both. Change anything you like, or ask the agent to build one of your own.
 
 **[Open the editor in your browser and try them now →](https://circuitry.dev)**
 
