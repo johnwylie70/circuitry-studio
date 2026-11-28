@@ -20,17 +20,21 @@ Nothing here is a video of someone else's screen trick. Everything below runs in
 
 **The Megademo.** A chiptune and twelve parts of effects, in the style of the C64 and Amiga, made in Circuitry Studio — the whole IDE demonstrated in three minutes of fun.
 
-<video src="videos/megademo.mp4" controls poster="videos/megademo-poster.jpg" width="720"></video>
+[![The Megademo: the title screen over a neon grid](videos/megademo-poster.jpg)](https://youtu.be/6fKMwrOik5k)
 
-*[Watch the Megademo on YouTube →](https://youtu.be/6fKMwrOik5k)* · *[its repository →](https://github.com/johnwylie70/megademo)*
+*[▶ Watch the Megademo on YouTube →](https://youtu.be/6fKMwrOik5k)* · *[its repository →](https://github.com/johnwylie70/megademo)*
 
 **Workflows that run in the editor.** Draw the nodes, click Run, and the output renders on the canvas. Deploy the same workflow as a webhook API, or turn it into real code in any of thirteen languages.
 
-<video src="videos/workflow-demo.mp4" controls poster="videos/workflow-demo-poster.jpg" width="720"></video>
+[![The workflow demo: nodes drawing a pipeline on the canvas](videos/workflow-demo-poster.jpg)](videos/workflow-demo.mp4)
+
+*[▶ Play the workflow demo →](videos/workflow-demo.mp4)*
 
 **The architecture, drawn and explained.** A system diagram that reads its own code and narrates what it finds.
 
-<video src="videos/system-diagrams.mp4" controls poster="videos/system-diagrams-poster.jpg" width="720"></video>
+[![The system-diagrams demo: a diagram drawn from its own code](videos/system-diagrams-poster.jpg)](videos/system-diagrams.mp4)
+
+*[▶ Play the system-diagrams demo →](videos/system-diagrams.mp4)*
 
 ## The surfaces
 
