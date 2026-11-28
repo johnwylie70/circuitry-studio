@@ -1,4 +1,4 @@
-<p align="center"><img src="images/logo-512.png" width="110" alt="The Circuitry logo"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/logo-white.png"><img src="images/logo-white.png" width="110" alt="The Circuitry logo"></picture></p>
 
 # Circuitry Studio
 
@@ -17,12 +17,6 @@ Circuitry Studio is one canvas where code, workflows, design, diagrams, notebook
 ## See it
 
 Nothing here is a video of someone else's screen trick. Everything below runs in Circuitry, in JavaScript or in Python, and every file opens with its code beside its picture.
-
-**The Megademo.** A chiptune and twelve parts of effects, in the style of the C64 and Amiga, made in Circuitry Studio — the whole IDE demonstrated in three minutes of fun.
-
-[![The Megademo: the title screen over a neon grid](videos/megademo-poster.jpg)](https://youtu.be/6fKMwrOik5k)
-
-*[▶ Watch the Megademo on YouTube →](https://youtu.be/6fKMwrOik5k)* · *[its repository →](https://github.com/johnwylie70/megademo)*
 
 **Workflows that run in the editor.** Draw the nodes, click Run, and the output renders on the canvas. Deploy the same workflow as a webhook API, or turn it into real code in any of thirteen languages.
 
@@ -63,7 +57,13 @@ The libraries and demos below were all built in Circuitry Studio, and each one i
 | Controls: dials, keyboards, scopes | [dials.js](https://github.com/johnwylie70/dials.js) | [pydials](https://github.com/johnwylie70/pydials) |
 | Sheet music | [notation.js](https://github.com/johnwylie70/notation.js) | [pynotation](https://github.com/johnwylie70/pynotation) |
 
-And the [Megademo](https://github.com/johnwylie70/megademo) puts all three sound libraries and a chiptune through twelve parts of demo-scene effects. Maths animations live at [pymations](https://github.com/johnwylie70/pymations), and [openclaw-circuit](https://github.com/johnwylie70/openclaw-circuit) connects Circuitry to the models your Circuit shares.
+And the [Megademo](https://github.com/johnwylie70/megademo) puts all three sound libraries through twelve parts of demo-scene effects, in the style of the C64 and Amiga — the whole IDE demonstrated in three minutes of fun.
+
+[![The Megademo: the title screen over a neon grid](videos/megademo-poster.jpg)](https://youtu.be/6fKMwrOik5k)
+
+*[▶ Watch the Megademo on YouTube →](https://youtu.be/6fKMwrOik5k)*
+
+Maths animations live at [pymations](https://github.com/johnwylie70/pymations), and [openclaw-circuit](https://github.com/johnwylie70/openclaw-circuit) connects Circuitry to the models your Circuit shares.
 
 ## Get it
 
