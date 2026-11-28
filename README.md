@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/logo-white.png"><img src="images/logo-white.png" width="110" alt="The Circuitry logo"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/logo-white.png"><img src="images/logo-white.png" width="48" alt="The Circuitry logo"></picture></p>
 
 # Circuitry Studio
 
@@ -14,28 +14,28 @@ Every tool you need to create or vibe code: apps, websites, diagrams, presentati
 
 Circuitry Studio is one canvas where code, workflows, design, diagrams, notebooks, sheets and agents live together. Chat is AI's first interface, not its last: here the AI works where you work — an agent edits your code in its editor, a workflow draws itself as nodes on a canvas, a design renders beside the code that made it. Nothing is hidden in a scroll of text.
 
-## See it
-
-Nothing here is a video of someone else's screen trick. Everything below runs in Circuitry, in JavaScript or in Python, and every file opens with its code beside its picture.
-
-**Workflows that run in the editor.** Draw the nodes, click Run, and the output renders on the canvas. Deploy the same workflow as a webhook API, or turn it into real code in any of thirteen languages.
-
-[![The workflow demo: nodes drawing a pipeline on the canvas](videos/workflow-demo-poster.jpg)](videos/workflow-demo.mp4)
-
-*[▶ Play the workflow demo →](videos/workflow-demo.mp4)*
-
-**The architecture, drawn and explained.** A system diagram that reads its own code and narrates what it finds.
-
-[![The system-diagrams demo: a diagram drawn from its own code](videos/system-diagrams-poster.jpg)](videos/system-diagrams.mp4)
-
-*[▶ Play the system-diagrams demo →](videos/system-diagrams.mp4)*
-
 ## The surfaces
 
 | | | |
 |---|---|---|
 | ![The code editor, with Python fractals running beside it](images/code-python-fractals.jpg) **Code, with its picture beside it.** A real editor with breakpoints, in Python or JavaScript. | ![A workflow of connected nodes running in the editor](images/react-editor.jpg) **Workflows.** Agents, APIs and code as nodes on a canvas that runs. | ![The design studio laying out a web page](images/web-design.jpg) **Design.** Pages and app screens, HTML and layout, with the pen at hand. |
 | ![The whiteboard, with sketches and arrows](images/whiteboard-sketch.jpg) **Whiteboards.** Sketch, plan, think — and keep it in the project. | ![A CodeBook notebook with plots and figures inline](images/codebook-surface-plot.jpg) **Notebooks.** Cells of markdown, code, tables and charts, run top to bottom. | ![A 3D scene running in three.js](images/threejs-3d-scene.jpg) **3D.** Three.js scenes that run live beside their code. |
+
+## See it
+
+Everything below runs in Circuitry, in JavaScript or in Python, and every file opens with its code beside its picture.
+
+**Workflows that run in the editor.** Draw the nodes, click Run, and the output renders on the canvas. Deploy the same workflow as a webhook API, or turn it into real code in any of thirteen languages.
+
+[![The workflow demo: nodes drawing a pipeline on the canvas](videos/workflow-demo-poster.jpg)](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/marketing/homepage/workflow-demo.mp4)
+
+*[▶ Play the workflow demo →](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/marketing/homepage/workflow-demo.mp4)*
+
+**The architecture, drawn and explained.** A system diagram that reads its own code and narrates what it finds.
+
+[![The system-diagrams demo: a diagram drawn from its own code](videos/system-diagrams-poster.jpg)](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/marketing/homepage/system-diagrams.mp4)
+
+*[▶ Play the system-diagrams demo →](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/marketing/homepage/system-diagrams.mp4)*
 
 ## Major features
 
