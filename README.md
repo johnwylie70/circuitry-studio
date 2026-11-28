@@ -20,6 +20,14 @@ Circuitry is highly visual: nothing is a black box. Every editor opens beside it
 
 [![The React editor: Homepage.tsx on the left, the page it draws updating beside it as you type](images/react-editor.jpg)](https://www.circuitry.dev)
 
+## Ask the agent — watch it appear
+
+Ask the agent to build a Pac-Man clone, and it appears: the game running in the preview, its code beside the agent chat box, both updating as the agent works. Nothing hidden in a black box — you see everything it makes where you can play with it.
+
+[![Pak-Mann, a Pac-Man clone built by the agent in Circuitry: the arcade attract screen with the four ghosts](images/pakmann.png)](https://www.circuitry.dev)
+
+Games, websites, diagrams, workflows — the demos folder is full of things the agent built like this. Ask for your own, change the code while it runs, and watch the preview answer.
+
 ## The surfaces
 
 | | | |
