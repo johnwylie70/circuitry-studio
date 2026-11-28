@@ -6,7 +6,7 @@
 
 [![Circuitry on a laptop, an iPad and an iPhone: the Synthesizer demo's Python code and its dials on the laptop and phone, a visual-effects scene on the iPad](images/laptop-ipad-iphone.png)](https://www.circuitry.dev)
 
-**[Open Circuitry in your browser →](https://circuitry.dev)**
+**[Download for macOS, Windows & Linux →](https://circuitry.dev/download)** &nbsp;·&nbsp; **[Open in your browser →](https://circuitry.dev)**
 
 Every tool you need to create or vibe code: apps, websites, diagrams, presentations, 3D, music and animated explainer videos. For work or your next startup, for fun, or for learning — start the moment an idea arrives, on whatever is in your hand: desktop, tablet or phone.
 
@@ -40,10 +40,36 @@ Everything below runs in Circuitry, in JavaScript or in Python, and every file o
 ## Major features
 
 - **See and control what AI builds.** Frontier cloud models, local models, or CLI agents such as Claude Code, Codex and Gemini as nodes on your canvas — working where you can watch, steer and stop them.
-- **Workflows that are real programs.** Draw a pipeline, run it in the editor, then deploy it as a webhook API with rollback. Or press Generate Code and take the same pipeline out as code in your own language, to host yourself. No lock-in.
-- **A full IDE underneath.** Python with breakpoint debugging (natively on the desktop, in WebAssembly in the browser), JavaScript, Git, and a real editor for every file.
+- **Workflows that are real programs.** Draw a pipeline, run it in the editor, then deploy it as a webhook API with rollback. Or press Generate Code and take the same pipeline out as production code in thirteen languages, to host yourself. No lock-in.
+- **A full IDE underneath.** Breakpoint debugging, Git, and a real editor for every file — in the desktop app or the browser.
 - **Everything in one project.** Code, workflows, designs, whiteboards, notebooks and sheets share one canvas, and co-edit live with someone else on any device.
-- **On every device you own.** macOS, Windows, Linux and the web — with an iPad app that turns Apple Pencil handwriting into running code and architecture.
+
+## Languages
+
+Circuitry runs ten languages, chosen per step — one piece of work can wrangle data in Python, hand the heavy pass to Rust, and format the answer in JavaScript:
+
+| Language | Where it runs |
+|---|---|
+| **Python** | On any device — or natively on your computer, dramatically faster for anything numeric |
+| **JavaScript, TypeScript** | On any device, nothing to install |
+| **Lua, Ruby** | On any device, with the standard library |
+| **Go, Rust, C, C++, Zig** | Compiled to WebAssembly: build once beside your computer, then run anywhere — a phone included, offline |
+| **Shell** | On a computer of your own, connected via [Circuit](https://circuitry.dev/docs/circuit) |
+
+Workflow code nodes, CodeBook cells and demos all take the same ten languages, and Generate Code exports a whole pipeline as production code in thirteen.
+
+## Platforms
+
+| Platform | Download | What runs there |
+|---|---|---|
+| **macOS** (Apple Silicon & Intel) | [.dmg →](https://circuitry.dev/download) | The full studio: every editor, real terminals for your coding agents, breakpoint debugging, compilers installed for you |
+| **Windows** (x64 & ARM64) | [.exe →](https://circuitry.dev/download) | The full studio, as above |
+| **Linux** (x64 & ARM64) | [.deb / .rpm / AppImage →](https://circuitry.dev/download) | The full studio, as above |
+| **Web** | [circuitry.dev →](https://circuitry.dev) | The full studio in the browser — nothing to install, Python runs via WebAssembly |
+| **iPad** | App Store | The full studio with Apple Pencil: sketch, and it becomes running code and architecture |
+| **iPhone & Android** | App stores | The same editors, the same agent, the same files — and laptop mode on folding phones |
+
+Drive them all from one another with [Circuit](https://circuitry.dev/docs/circuit): a small app on your Mac, PC or Linux box that your other devices reach over Wi-Fi — or from anywhere with [Home Circuit](https://circuitry.dev/docs/circuit).
 
 ## Made in Circuitry
 
@@ -67,7 +93,7 @@ Maths animations live at [pymations](https://github.com/johnwylie70/pymations), 
 
 ## Get it
 
-Open [circuitry.dev](https://circuitry.dev) in a browser and start — nothing to install. The desktop app for macOS, Windows and Linux is a download away. Free for non-commercial use.
+**[Download the desktop app →](https://circuitry.dev/download)** — macOS, Windows and Linux, or open [circuitry.dev](https://circuitry.dev) in a browser and start with nothing to install. Free for non-commercial use.
 
 ---
 
