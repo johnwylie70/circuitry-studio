@@ -39,16 +39,26 @@ Everything below runs in Circuitry, in JavaScript or in Python, and every file o
 
 ## Major features
 
-- **See and control what AI builds.** Frontier cloud models, local models, or CLI agents such as Claude Code, Codex and Gemini as nodes on your canvas — working where you can watch, steer and stop them.
+- **See and control what AI builds.** Any model and any agent, working as nodes on your canvas where you can watch, steer and stop them — see Agents & models below.
 - **Workflows that are real programs.** Draw a pipeline, run it in the editor, then deploy it as a webhook API with rollback. Or press Generate Code and take the same pipeline out as production code in thirteen languages, to host yourself. No lock-in.
 - **A full IDE underneath.** Breakpoint debugging, Git, and a real editor for every file — in the desktop app or the browser.
 - **Everything in one project.** Code, workflows, designs, whiteboards, notebooks and sheets share one canvas, and co-edit live with someone else on any device.
+
+## Agents & models
+
+Bring the agent and the model you already pay for — or take ours:
+
+- **Seven coding agents**, side by side: **Claude Code, Codex CLI, Antigravity CLI, Gemini CLI, Qwen Code, OpenCode and DeepSeek Harness** — running in real terminals on your own machine, driven from any device over Circuit. The conversation follows you: start at your desk, continue on your phone.
+- **The built-in agent** reads the document you're working in — its real structure, not a screenshot — and edits with plan and diff approval.
+- **Models:** frontier cloud models on Circuitry's credits (Kimi, GLM, Qwen and more), your own key, an [OpenRouter](https://openrouter.ai) key or your own endpoint.
+- **Local and private:** Ollama, LM Studio and MLX models on your own machines with nothing sent to the cloud — or Apple Intelligence fully on-device.
+- **OpenClaw** — use the models your Circuit shares, via [openclaw-circuit](https://github.com/johnwylie70/openclaw-circuit).
 
 ## Everything in the studio
 
 | | |
 |---|---|
-| **Agentic IDE** | Agent chat and inline AI in every editor; Claude Code, Codex and Gemini in real terminals; vim mode everywhere; breakpoint debugging for Python, JavaScript and TypeScript; interactive terminals |
+| **Agentic IDE** | Agent chat and inline AI in every editor; seven CLI coding agents — Claude Code, Codex, Antigravity, Gemini CLI, Qwen Code, OpenCode, DeepSeek Harness — in real terminals; vim mode everywhere; breakpoint debugging for Python, JavaScript and TypeScript; interactive terminals |
 | **Sketch & diagrams** | Handwriting becomes text; sketches pin arrows and become diagrams; a sketched system becomes a runnable workflow; flowcharts, sequence and class diagrams the agent draws from how the code actually works |
 | **The agent tests its work** | It opens what it built, clicks, types and taps through it, reads the console and network, and checks phone and tablet layouts at real widths — while you watch |
 | **Design** | A full vector and UI design studio: artboards, layers, alignment guides, 1,900+ fonts, shape recognition; drawings convert to HTML, SVG and code; multi-page website builder |
@@ -56,7 +66,7 @@ Everything below runs in Circuitry, in JavaScript or in Python, and every file o
 | **Data** | SQLite, Postgres, MySQL, SQL Server, Oracle, Snowflake, BigQuery and Supabase nodes with a visual editor and SQL wizard; Excel-compatible spreadsheets; bar, line, scatter, pie and 3D charts; an AI Data Wizard; vector store and RAG knowledge base |
 | **Workflows** | Agent, code, image, chart, database and 3D-scene nodes; conditions, loops, fork and join; an Integration Wizard for instant APIs; webhooks, triggers and cron scheduling; deploy to the cloud — or export the whole pipeline as production code in thirteen languages |
 | **Notebooks** | Any workflow opens as a CodeBook; every cell picks its language; compiled cells run offline at near-native speed, a phone included |
-| **Models & privacy** | Cloud frontier models, your own key, free local models (Ollama, LM Studio, MLX), or Apple Intelligence fully on-device; encrypted credentials and private environment variables |
+| **Models & privacy** | Frontier models on Circuitry's credits, your own key, OpenRouter or your own endpoint; free local models (Ollama, LM Studio, MLX) or Apple Intelligence fully on-device; encrypted credentials and private environment variables |
 | **Devices & compute** | Pair iPad, iPhone and Android with your computer over Wi-Fi; Home Circuit reaches it from anywhere; cloud Linux dev machines; clusters with parallel execution and GPU acceleration |
 | **Collaboration** | Share any document with a link; live co-editing with cursors and pen; pair programming across tabs and documents; request and grant edit control |
 
