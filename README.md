@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/logo-white.png"><img src="images/logo-white.png" width="48" alt="The Circuitry logo"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/johnwylie70/circuitry-studio/main/images/logo-white.png"><img src="https://raw.githubusercontent.com/johnwylie70/circuitry-studio/main/images/logo-512.png" width="48" alt="The Circuitry logo"></picture></p>
 
 # Circuitry Studio
 
