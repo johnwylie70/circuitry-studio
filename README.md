@@ -56,14 +56,44 @@ A folder of demos ships with Circuitry, and each one is the real thing: open it 
 
 **[Open the editor in your browser and try them now →](https://circuitry.dev)**
 
-| | | |
-|---|---|---|
-| [![A 3D graphics card pulled apart into its layers: shroud, fans, water block, circuit board and backplate](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/gpu-exploded/thumbnail.jpg)](https://circuitry.dev) **GPU.** Drag to look around a graphics card pulled apart into its layers, change the cooling, then record it as a video. | [![Harbour Books, a working Django bookshop with a basket and a catalogue](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/django-bookshop/thumbnail.jpg)](https://circuitry.dev) **Django bookshop.** A working store: catalogue, basket and search, back-end included. | [![Vector Surge, a neon racing game on a purple road](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/neon-racer/thumbnail.jpg)](https://circuitry.dev) **Neon Racer.** A racing game on a canvas — press play, then change the code. |
-| [![Saturn seen from space, its rings lit by the sun](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/solar-system/thumbnail.jpg)](https://circuitry.dev) **Solar system.** Saturn and its moons in three.js, in your browser. | [![Space Rocks, a vector arcade shooter on a grid](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/space-rocks/thumbnail.jpg)](https://circuitry.dev) **Space Rocks.** An arcade shooter in a few hundred lines. | [![A synthesizer panel of dials, a filter, a delay, a reverb and a keyboard](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/synthesizer/thumbnail.jpg)](https://circuitry.dev) **Synthesizer.** The dials-and-keys synth the screenshots above play. |
-
-And more — every one openable in the editor with its code:
-
-[![Ink in Water](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/ink-in-water/thumbnail.jpg)](https://circuitry.dev) [![3D Rocket](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/rocket-launch-3d/thumbnail.jpg)](https://circuitry.dev) [![Model Viewer](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/model-viewer/thumbnail.jpg)](https://circuitry.dev) [![Torus Knot](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/torus-knot/thumbnail.jpg)](https://circuitry.dev) [![Cube Spiral](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/cube-spiral/thumbnail.jpg)](https://circuitry.dev) [![Wave Grid](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/wave-grid/thumbnail.jpg)](https://circuitry.dev) [![Starfield](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/starfield/thumbnail.jpg)](https://circuitry.dev) [![Night Drive](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/night-drive/thumbnail.jpg)](https://circuitry.dev) [![Step Sequencer](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/step-sequencer/thumbnail.jpg)](https://circuitry.dev) [![Twinkle](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/twinkle/thumbnail.jpg)](https://circuitry.dev) [![Shape Morph](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/shape-morph/thumbnail.jpg)](https://circuitry.dev) [![Pythagoras](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/pythagoras/thumbnail.jpg)](https://circuitry.dev) [![Explainer Toolkit](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/explainer-toolkit/thumbnail.jpg)](https://circuitry.dev) [![Snake](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/snake/thumbnail.jpg)](https://circuitry.dev) [![Sky Hopper](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/sky-hopper/thumbnail.jpg)](https://circuitry.dev) [![Memory Match](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/memory-match/thumbnail.jpg)](https://circuitry.dev)
+<table>
+<tr>
+<td><a href="https://circuitry.dev"><img src="https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/gpu-exploded/thumbnail.jpg" height="140"></a><br><strong>GPU</strong> — a graphics card pulled apart into its layers; drag to look around, then record it as a video</td>
+<td><a href="https://circuitry.dev"><img src="https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/django-bookshop/thumbnail.jpg" height="140"></a><br><strong>Django bookshop</strong> — a working store: catalogue, basket and search, back-end included</td>
+<td><a href="https://circuitry.dev"><img src="https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/neon-racer/thumbnail.jpg" height="140"></a><br><strong>Neon Racer</strong> — a racing game on a canvas; press play, then change the code</td>
+<td><a href="https://circuitry.dev"><img src="https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/solar-system/thumbnail.jpg" height="140"></a><br><strong>Solar system</strong> — the planets at their true speeds; tap one to follow it</td>
+</tr>
+<tr>
+<td><a href="https://circuitry.dev"><img src="https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/space-rocks/thumbnail.jpg" height="140"></a><br><strong>Space Rocks</strong> — an arcade shooter; each rock splits in two when hit</td>
+<td><a href="https://circuitry.dev"><img src="https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/synthesizer/thumbnail.jpg" height="140"></a><br><strong>Synthesizer</strong> — a synth you can play: dials, filter, delay, reverb and keys</td>
+<td><a href="https://circuitry.dev"><img src="https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/ink-in-water/thumbnail.jpg" height="140"></a><br><strong>Ink in Water</strong> — swirling ink in real simulated water; drag a finger through it</td>
+<td><a href="https://circuitry.dev"><img src="https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/rocket-launch-3d/thumbnail.jpg" height="140"></a><br><strong>3D Rocket</strong> — a launch to orbit; the booster lands on a drone ship</td>
+</tr>
+<tr>
+<td><a href="https://circuitry.dev"><img src="https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/model-viewer/thumbnail.jpg" height="140"></a><br><strong>Model Viewer</strong> — a real 3D model from a file, turning on a studio floor</td>
+<td><a href="https://circuitry.dev"><img src="https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/torus-knot/thumbnail.jpg" height="140"></a><br><strong>Torus Knot</strong> — a 3D knot that turns, in about fifteen lines of Python</td>
+<td><a href="https://circuitry.dev"><img src="https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/cube-spiral/thumbnail.jpg" height="140"></a><br><strong>Cube Spiral</strong> — 400 cubes in a rainbow spiral, drawn by a short program</td>
+<td><a href="https://circuitry.dev"><img src="https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/wave-grid/thumbnail.jpg" height="140"></a><br><strong>Wave Grid</strong> — 225 rainbow cubes rippling out from the centre, like water</td>
+</tr>
+<tr>
+<td><a href="https://circuitry.dev"><img src="https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/starfield/thumbnail.jpg" height="140"></a><br><strong>Starfield</strong> — fly through 300 stars; hold down to go faster</td>
+<td><a href="https://circuitry.dev"><img src="https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/night-drive/thumbnail.jpg" height="140"></a><br><strong>Night Drive</strong> — a song plays and its notes are written out as sheet music as it goes</td>
+<td><a href="https://circuitry.dev"><img src="https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/step-sequencer/thumbnail.jpg" height="140"></a><br><strong>Step Sequencer</strong> — eight channels of sixteen steps, played by the sound engine</td>
+<td><a href="https://circuitry.dev"><img src="https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/twinkle/thumbnail.jpg" height="140"></a><br><strong>Twinkle</strong> — the nursery rhyme written as code and shown as sheet music</td>
+</tr>
+<tr>
+<td><a href="https://circuitry.dev"><img src="https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/shape-morph/thumbnail.jpg" height="140"></a><br><strong>Shape Morph</strong> — a square flows into a circle, a triangle, a star and a hexagon</td>
+<td><a href="https://circuitry.dev"><img src="https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/pythagoras/thumbnail.jpg" height="140"></a><br><strong>Pythagoras</strong> — why a² + b² = c², four triangles rearranged inside a square</td>
+<td><a href="https://circuitry.dev"><img src="https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/explainer-toolkit/thumbnail.jpg" height="140"></a><br><strong>Explainer Toolkit</strong> — meshing gears, donut charts and number lines for explainer videos</td>
+<td><a href="https://circuitry.dev"><img src="https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/snake/thumbnail.jpg" height="140"></a><br><strong>Snake</strong> — steer the snake to the apples; each one makes it longer</td>
+</tr>
+<tr>
+<td><a href="https://circuitry.dev"><img src="https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/sky-hopper/thumbnail.jpg" height="140"></a><br><strong>Sky Hopper</strong> — flap to stay in the air and fly through the gaps</td>
+<td><a href="https://circuitry.dev"><img src="https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/demos/memory-match/thumbnail.jpg" height="140"></a><br><strong>Memory Match</strong> — turn the cards two at a time and find the eight pairs</td>
+<td></td>
+<td></td>
+</tr>
+</table>
 
 ## Major features
 
