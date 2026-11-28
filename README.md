@@ -125,6 +125,10 @@ Class, sequence, entity-relationship, state, flowchart and workflow diagrams —
 
 Python and JavaScript you can see, hear and play. It is a highly visual IDE with instant feedback: beginners get results in a few lines, and that inspires them to learn more.
 
+[![Fun to learn: a Circuitry scene drawing and playing on the device](images/education-journey-poster.webp)](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/marketing/homepage/education-journey-16x9.mp4)
+
+*[▶ Play the education tour →](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/marketing/homepage/education-journey-16x9.mp4)*
+
 **[Start learning →](https://circuitry.dev/docs/learn)**
 
 ## Circuit: your computer, from anywhere
