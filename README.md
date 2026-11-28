@@ -22,11 +22,9 @@ Circuitry is highly visual: nothing is a black box. Every editor opens beside it
 
 ## Ask the agent — watch it appear
 
-Ask the agent to build a Pac-Man clone, and it appears: the game running in the preview, its code beside the agent chat box, both updating as the agent works. Nothing hidden in a black box — you see everything it makes where you can play with it.
+Ask the agent to build something, and you watch it appear in the editor: the thing itself running in its preview, its code beside it, the agent chat box next to them both. Nothing hidden in a black box — you see every file it writes and can change the code while it runs.
 
-[![Pak-Mann, a Pac-Man clone built by the agent in Circuitry: the arcade attract screen with the four ghosts](images/pakmann.png)](https://www.circuitry.dev)
-
-Games, websites, diagrams, workflows — the demos folder is full of things the agent built like this. Ask for your own, change the code while it runs, and watch the preview answer.
+Games, websites, diagrams, workflows — the demos below all began as an ask like that, and a folder of them ships with Circuitry.
 
 ## The surfaces
 
@@ -51,6 +49,15 @@ Everything below runs in Circuitry, in JavaScript or in Python, and every file o
 [![The system-diagrams demo: a diagram drawn from its own code](videos/system-diagrams-poster.jpg)](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/marketing/homepage/system-diagrams.mp4)
 
 *[▶ Play the system-diagrams demo →](https://cjhoewonfnnydijsxbut.supabase.co/storage/v1/object/public/marketing/homepage/system-diagrams.mp4)*
+
+## The Demos folder
+
+A folder of demos ships with Circuitry, and each one is the real thing: open it and it appears in the editor — running in its preview, its code beside it, the agent chat box next to them both. Change anything you like; the demo you open is your own copy. Or ask the agent to build one of your own, and watch it appear the same way.
+
+| | | |
+|---|---|---|
+| ![A 3D graphics card pulled apart into its layers: shroud, fans, water block, circuit board and backplate](images/demo-gpu.jpg) **GPU.** Drag to look around a graphics card pulled apart into its layers, change the cooling, then record it as a video. | ![Harbour Books, a working Django bookshop with a basket and a catalogue](images/demo-django.jpg) **Django bookshop.** A working store: catalogue, basket and search, back-end included. | ![Vector Surge, a neon racing game on a purple road](images/demo-neon-racer.jpg) **Neon Racer.** A racing game on a canvas — press play, then change the code. |
+| ![Saturn seen from space, its rings lit by the sun](images/demo-solar-system.jpg) **Solar system.** Saturn and its moons in three.js, in your browser. | ![Space Rocks, a vector arcade shooter on a grid](images/demo-space-rocks.jpg) **Space Rocks.** An arcade shooter in a few hundred lines. | ![A synthesizer panel of dials, a filter, a delay, a reverb and a keyboard](images/demo-synthesizer.jpg) **Synthesizer.** The dials-and-keys synth the screenshots above play. |
 
 ## Major features
 
