@@ -51,7 +51,7 @@ Bring the agent and the model you already pay for — or take ours:
 - **Seven coding agents**, side by side: **Claude Code, Codex CLI, Antigravity CLI, Gemini CLI, Qwen Code, OpenCode and DeepSeek Harness** — running in real terminals on your own machine, driven from any device over Circuit. The conversation follows you: start at your desk, continue on your phone.
 - **The built-in agent** reads the document you're working in — its real structure, not a screenshot — and edits with plan and diff approval.
 - **Models:** frontier cloud models on Circuitry's credits (Kimi, GLM, Qwen and more), your own key, an [OpenRouter](https://openrouter.ai) key or your own endpoint.
-- **Local and private:** Ollama, LM Studio and MLX models on your own machines with nothing sent to the cloud — or Apple Intelligence fully on-device.
+- **Local and private:** Ollama, LM Studio, MLX and Strata models on your own machines with nothing sent to the cloud — or Apple Intelligence fully on-device.
 - **OpenClaw** — run it inside Circuitry, or share your Circuit's models *with* OpenClaw via [openclaw-circuit](https://github.com/johnwylie70/openclaw-circuit) — on the machine running it, your other computers, and the whole Circuit cluster.
 
 ## Everything in the studio
