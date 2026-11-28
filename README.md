@@ -139,7 +139,7 @@ Python and JavaScript you can see, hear and play. It is a highly visual IDE with
 
 ## The Demos folder
 
-A folder of demos ships with Circuitry, and each one is the real thing: open it and it appears in the editor — running in its preview, its code beside it, the agent chat box next to them both. Circuitry is highly visual: the code and the preview sit side by side, with your coding agent of choice next to them, so you get fast visual results. Change anything you like, or ask the agent to build one of your own.
+A folder of demos ships with Circuitry, most of them deliberately minimal: ten or twenty lines of Python or JavaScript that draw a 3D knot, spiral 400 cubes, play a synthesizer or solve an equation — one idea at a time, the way a first program should be. Some are super-basic on purpose, to teach how to code. Minimal is the teaching style, not the limit: the libraries and editor features that draw them — graphics on the canvas and in 3D, sound and synths, dials, sheet music, GPU effects — will build anything you like, in Python as readily as JavaScript, on any device or platform. Open any demo and it appears in the editor — running in its preview, its code beside it, the agent chat box next to them both. Change anything you like, or ask the agent to build one of your own.
 
 **[Open the editor in your browser and try them now →](https://circuitry.dev)**
 
