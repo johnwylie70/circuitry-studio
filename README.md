@@ -52,7 +52,7 @@ Bring the agent and the model you already pay for — or take ours:
 - **The built-in agent** reads the document you're working in — its real structure, not a screenshot — and edits with plan and diff approval.
 - **Models:** frontier cloud models on Circuitry's credits (Kimi, GLM, Qwen and more), your own key, an [OpenRouter](https://openrouter.ai) key or your own endpoint.
 - **Local and private:** Ollama, LM Studio and MLX models on your own machines with nothing sent to the cloud — or Apple Intelligence fully on-device.
-- **OpenClaw** — use the models your Circuit shares, via [openclaw-circuit](https://github.com/johnwylie70/openclaw-circuit).
+- **OpenClaw** — run it inside Circuitry, or share your Circuit's models *with* OpenClaw via [openclaw-circuit](https://github.com/johnwylie70/openclaw-circuit) — on the machine running it, your other computers, and the whole Circuit cluster.
 
 ## Everything in the studio
 
@@ -67,7 +67,7 @@ Bring the agent and the model you already pay for — or take ours:
 | **Workflows** | Agent, code, image, chart, database and 3D-scene nodes; conditions, loops, fork and join; an Integration Wizard for instant APIs; webhooks, triggers and cron scheduling; deploy to the cloud — or export the whole pipeline as production code in thirteen languages |
 | **Notebooks** | Any workflow opens as a CodeBook; every cell picks its language; compiled cells run offline at near-native speed, a phone included |
 | **Models & privacy** | Frontier models on Circuitry's credits (Kimi, GLM, Qwen and more), your own key, OpenRouter or your own endpoint; free local models (Ollama, LM Studio, MLX) or Apple Intelligence fully on-device; encrypted credentials and private environment variables |
-| **OpenClaw** | Run OpenClaw from a Circuitry chat — its chat view, its terminal, or its own web app, all on one conversation. It gets your Circuit's models and Circuitry's tools automatically, and you can talk to it from a phone or tablet, anywhere |
+| **OpenClaw** | Run OpenClaw from a Circuitry chat — its chat view, its terminal, its own web app or an editor in Circuitry, all on one conversation. It gets your Circuit's models and Circuitry's tools automatically, and you can talk to it from a phone or tablet, anywhere. The other way round too: the [openclaw-circuit](https://github.com/johnwylie70/openclaw-circuit) plugin shares your Circuit's models with OpenClaw — on the machine running it, on your other computers, and across your whole Circuit cluster |
 | **Circuit** | A companion tray app for your Mac, PC or Linux box: native Python 10–100× faster than the browser, file-system and terminal access, GPU acceleration for AI and data science. The desktop app has it built in; add Circuit to other machines as extra compute nodes, or use a Cloud Circuit — a Linux dev machine when you have no computer of your own |
 | **Compute clusters** | Connect several machines and route each code node to the server that suits it; fan work out with Fork and Join so branches run in parallel; pair a GPU box for AI workloads with general-purpose machines for everything else |
 | **Mobile** | iPhone and Android run the complete studio self-contained: JavaScript, TypeScript, Lua, Ruby and Python on the device, compiled steps offline as WebAssembly, breakpoints and vim on the phone with a dedicated key row, and laptop mode on folding phones. Coding agents run on your computer and mirror live to the device in your hand |
